@@ -698,6 +698,24 @@
       "ai": true,
       "added": "2026-12-01",
       "credit": "Yes"
+    },
+    {
+      "id": "city-005",
+      "title": "Gemini Generated Image Yr5ohmyr5ohmyr5o",
+      "category": "city",
+      "tags": [
+        "city",
+        "cityatnight #urbanrain #japannight #wetasphalt #rainynight #raw_natural_shot #handhelddslr #streetphotography #mood #filmgrain #9_19_5_wallpaper #phonewallpaper #authenticnight"
+      ],
+      "thumb": "thumbs/city-005.webp",
+      "full": "full/city-005.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#4a4d45",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
+      "credit": "Yes"
     }
   ],
   "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@7e9aedd4affd7469b30aced603907306f2a9ea80/"
