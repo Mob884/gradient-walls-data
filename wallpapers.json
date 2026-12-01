@@ -752,6 +752,24 @@
       "ai": true,
       "added": "2026-12-01",
       "credit": "Yes"
+    },
+    {
+      "id": "dark-009",
+      "title": "Gemini Generated Image J6nsu6j6nsu6j6ns (2)",
+      "category": "dark",
+      "tags": [
+        "dark",
+        "#darkmacro #volcanicrock #blacksand #naturetexture #waterripples #moodydark #amoled #minimalnature #rawphotography #phonewallpaper"
+      ],
+      "thumb": "thumbs/dark-009.webp",
+      "full": "full/dark-009.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#3b4246",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
+      "credit": "Yes"
     }
   ],
   "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@8b052b698ce36e8e2159a98c4258b3470f6a6901/"
