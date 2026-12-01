@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-17",
+  "updated": "2026-12-01",
   "base_url": "https://raw.githubusercontent.com/Mob884/gradient-walls-data/b67b033f5244136206f3ccf37a9c36f2368c5469/",
   "categories": [
     {
@@ -645,6 +645,23 @@
       "premium": false,
       "ai": true,
       "added": "2026-11-17",
+      "credit": "Yes"
+    },
+    {
+      "id": "space-003",
+      "title": "Gemini Generated Image Da4iuzda4iuzda4i",
+      "category": "space",
+      "tags": [
+        "space"
+      ],
+      "thumb": "thumbs/space-003.webp",
+      "full": "full/space-003.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#5a5142",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
       "credit": "Yes"
     }
   ],
