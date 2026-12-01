@@ -788,6 +788,60 @@
       "ai": true,
       "added": "2026-12-01",
       "credit": "Yes"
+    },
+    {
+      "id": "sunset-008",
+      "title": "Gemini Generated Image E7wkmne7wkmne7wk",
+      "category": "sunset",
+      "tags": [
+        "sunset",
+        "#rainyevening #tramtracks #highiso #reflection #prague #grit"
+      ],
+      "thumb": "thumbs/sunset-008.webp",
+      "full": "full/sunset-008.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#232927",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
+      "credit": "Yes"
+    },
+    {
+      "id": "sunset-009",
+      "title": "Gemini Generated Image 21x3wx21x3wx21x3",
+      "category": "sunset",
+      "tags": [
+        "sunset",
+        "#rainyevening #tramtracks #highiso #reflection #prague #grit"
+      ],
+      "thumb": "thumbs/sunset-009.webp",
+      "full": "full/sunset-009.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#696d70",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
+      "credit": "Yes"
+    },
+    {
+      "id": "sunset-010",
+      "title": "Gemini Generated Image G0w47rg0w47rg0w4",
+      "category": "sunset",
+      "tags": [
+        "sunset",
+        "#rainyevening #tramtracks #highiso #reflection #prague #grit"
+      ],
+      "thumb": "thumbs/sunset-010.webp",
+      "full": "full/sunset-010.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#878b88",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-01",
+      "credit": "Yes"
     }
   ],
   "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@ac58d20dfb1a3d5a7e1f269589c95d5d121ef12a/"
