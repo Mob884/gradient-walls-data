@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "base_url": "https://raw.githubusercontent.com/Mob884/gradient-walls-data/7131549a958575a953442cac03a3ecc330373813/",
   "categories": [
     {
@@ -841,6 +841,42 @@
       "premium": false,
       "ai": true,
       "added": "2026-12-01",
+      "credit": "Yes"
+    },
+    {
+      "id": "anime-007",
+      "title": "Gemini Generated Image Dlutokdlutokdlut",
+      "category": "anime",
+      "tags": [
+        "anime",
+        "#nightclouds #animeaesthetic #cozynight #sweetdreams #darkanimewallpaper #cosmicclouds #babypandas #sleepingpanda #fantasynight #9_19_5_wallpaper #phonewallpaper #lowlightkawaii"
+      ],
+      "thumb": "thumbs/anime-007.webp",
+      "full": "full/anime-007.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#31324b",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
+      "credit": "Yes"
+    },
+    {
+      "id": "anime-008",
+      "title": "Gemini Generated Image Pmj0espmj0espmj0",
+      "category": "anime",
+      "tags": [
+        "anime",
+        "#nightclouds #animeaesthetic #cozynight #sweetdreams #darkanimewallpaper #cosmicclouds #babypandas #sleepingpanda #fantasynight #9_19_5_wallpaper #phonewallpaper #lowlightkawaii"
+      ],
+      "thumb": "thumbs/anime-008.webp",
+      "full": "full/anime-008.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#272847",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
       "credit": "Yes"
     }
   ],
