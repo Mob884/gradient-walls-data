@@ -968,6 +968,78 @@
       "ai": true,
       "added": "2026-12-02",
       "credit": "Yes"
+    },
+    {
+      "id": "ocean-013",
+      "title": "Gemini Generated Image Itdx7bitdx7bitdx",
+      "category": "ocean",
+      "tags": [
+        "ocean",
+        "#peacefulbeach #sunsettwilight #lowtideripples #wetsandreflection #gentlehorizon #calmsea #coastalquiet #earthandsky #9_19_5"
+      ],
+      "thumb": "thumbs/ocean-013.webp",
+      "full": "full/ocean-013.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#727c87",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
+      "credit": "Yes"
+    },
+    {
+      "id": "ocean-014",
+      "title": "Gemini Generated Image 35k4jp35k4jp35k4",
+      "category": "ocean",
+      "tags": [
+        "ocean",
+        "#peacefulbeach #sunsettwilight #lowtideripples #wetsandreflection #gentlehorizon #calmsea #coastalquiet #earthandsky #9_19_5"
+      ],
+      "thumb": "thumbs/ocean-014.webp",
+      "full": "full/ocean-014.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#495368",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
+      "credit": "Yes"
+    },
+    {
+      "id": "ocean-015",
+      "title": "Gemini Generated Image X0vp1kx0vp1kx0vp",
+      "category": "ocean",
+      "tags": [
+        "ocean",
+        "#peacefulbeach #sunsettwilight #lowtideripples #wetsandreflection #gentlehorizon #calmsea #coastalquiet #earthandsky #9_19_5"
+      ],
+      "thumb": "thumbs/ocean-015.webp",
+      "full": "full/ocean-015.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#2e414d",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
+      "credit": "Yes"
+    },
+    {
+      "id": "ocean-016",
+      "title": "Gemini Generated Image Kantjjkantjjkant",
+      "category": "ocean",
+      "tags": [
+        "ocean",
+        "#peacefulbeach #sunsettwilight #lowtideripples #wetsandreflection #gentlehorizon #calmsea #coastalquiet #earthandsky #9_19_5"
+      ],
+      "thumb": "thumbs/ocean-016.webp",
+      "full": "full/ocean-016.webp",
+      "width": 1440,
+      "height": 3120,
+      "color": "#bba398",
+      "premium": false,
+      "ai": true,
+      "added": "2026-12-02",
+      "credit": "Yes"
     }
   ],
   "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@890f11e8d27fa34a20ddd1ec5b840d5a4fc1f5e5/"
