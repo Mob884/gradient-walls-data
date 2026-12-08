@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-08",
-  "base_url": "https://raw.githubusercontent.com/Mob884/gradient-walls-data/ffeee5c9d386f1ef08472db50e588f57e9f196ad/",
+  "base_url": "https://raw.githubusercontent.com/Mob884/gradient-walls-data/4e1f46aaf68edd3bdcd89065b2ae4a977ff71a2c/",
   "categories": [
     {
       "id": "space",
@@ -2188,5 +2188,5 @@
       "credit": "Yes"
     }
   ],
-  "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@ffeee5c9d386f1ef08472db50e588f57e9f196ad/"
+  "base_url_fallback": "https://cdn.jsdelivr.net/gh/Mob884/gradient-walls-data@4e1f46aaf68edd3bdcd89065b2ae4a977ff71a2c/"
 }
